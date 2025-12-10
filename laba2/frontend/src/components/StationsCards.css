@@ -1,0 +1,53 @@
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+  }
+  
+  .station-card {
+    background: #1a1d21;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    transition: 0.3s;
+    border: 1px solid #2b3136;
+  }
+  
+  .station-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+  }
+  
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+  
+  .card-header h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #e3f2fd;
+  }
+  
+  .status-tag {
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    text-transform: capitalize;
+  }
+  
+  .status-tag.active { background-color: #2e7d32; color: white; }
+  .status-tag.inactive { background-color: #616161; color: white; }
+  .status-tag.maintenance { background-color: #fbc02d; color: black; }
+  
+  .card-body p {
+    margin: 5px 0;
+    color: #cdd2d7;
+  }
+  
+  strong {
+    color: #fff;
+  }
+  

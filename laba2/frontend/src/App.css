@@ -1,0 +1,108 @@
+/* ======== GLOBAL DARK THEME ======== */
+
+body {
+  background-color: #121212;
+  color: #e5e5e5;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h2 {
+  color: #e9f5ee;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* ======== CONTENT SECTIONS ======== */
+
+.container section {
+  background: #1a1d21;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+  margin-bottom: 40px;
+}
+
+/* ======== TABLES ======== */
+
+table {
+  border-radius: 10px !important;
+  overflow: hidden;
+}
+
+.table-dark {
+  background-color: #222 !important;
+  color: #fff;
+}
+
+.table-dark th {
+  background-color: #2f3a3e !important;
+  border-color: #3d474b !important;
+}
+
+.table td,
+.table th {
+  background-color: #1f2428 !important;
+  border-color: #2a2f33 !important;
+  color: #d2d2d2;
+}
+
+.table tbody tr:hover td {
+  background-color: #2c343a !important;
+}
+
+/* ======== BADGES ======== */
+
+.badge {
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+}
+
+.badge-success {
+  background-color: #2e7d32 !important;
+}
+
+.badge-warning {
+  background-color: #ed6c02 !important;
+}
+
+.badge-danger {
+  background-color: #d32f2f !important;
+}
+
+.badge-secondary {
+  background-color: #616161 !important;
+}
+
+/* ======== BUTTON ======== */
+
+.btn-primary,
+.btn-outline-primary {
+  border-radius: 8px;
+}
+
+.btn-primary {
+  background-color: #2e7d32 !important;
+  border-color: #2e7d32 !important;
+}
+
+.btn-outline-primary {
+  border-color: #2e7d32 !important;
+  color: #2e7d32 !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: #2e7d32 !important;
+  color: white !important;
+}
+
+/* ======== LINKS ======== */
+a, a:visited {
+  color: #90caf9;
+}
+
+a:hover {
+  color: #bbdefb;
+}

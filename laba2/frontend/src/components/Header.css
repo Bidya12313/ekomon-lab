@@ -1,0 +1,37 @@
+.custom-navbar {
+    background-color: #0d47a1 !important;
+    padding: 12px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+  }
+  
+  .navbar-title {
+    color: white !important;
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+  
+  .nav-links .nav-item-link {
+    color: #bbdefb !important;
+    margin-right: 15px;
+    font-size: 1.05rem;
+  }
+  
+  .nav-item-link:hover {
+    color: #e3f2fd !important;
+  }
+  
+  .server-status {
+    color: #cfe8ff;
+    font-size: 0.95rem;
+  }
+  
+  .status-ok {
+    color: #81c784;
+    font-weight: 600;
+  }
+  
+  .toggle-btn {
+    background-color: #1565c0 !important;
+  }
+  
